@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: google-cloud-dns
-  version: "0.37.2"
+  version: "0.37.3"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: 295629de0ee9f5569ea321df17a0986f44d9675f736d65493a078121cdbe321a
+  sha256: 14fa5774227ce72f994e13edf75935b04d4e10826f833342e8e457e62f37100b
 
 build:
   number: 0
